@@ -366,13 +366,12 @@ export const FOOTER_LINKS = [
 ];
 
 export const CONTACT = {
+  companyName: "Vibrant Valley Pvt. Ltd.",
+  cin: "U68100GJ2026PTC184143",
   phone: "+91 97375 55499",
   email: "kunal@thevibrantvalley.com",
-  website: "https://www.TheVibrantValley.com",
-  websiteLabel: "www.TheVibrantValley.com",
-  location: "Velavadar Blackbuck Century, Gujarat",
-  // Where booking-form leads are POSTed as JSON. Set VITE_LEAD_ENDPOINT in a .env
-  // file (any form backend, CRM webhook or serverless function). While this is
-  // empty the form just shows the confirmation screen and sends nothing.
+  website: "https://www.thevibrantvalley.com",
+  websiteLabel: "www.thevibrantvalley.com",
+  location: "Velavadar Blackbuck National Park, Gujarat",
   leadEndpoint: "https://formspree.io/f/mdekgwlk",
 };
