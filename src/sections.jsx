@@ -435,12 +435,15 @@ export function Experience() {
     </p>
   </Reveal>
 
-  <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+ <div className="mt-16 space-y-24 md:space-y-32">
 
-    {/* Observation Tower */}
-    <Reveal>
+  {/* Observation Tower */}
+  <Reveal>
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+      {/* Image */}
       <div className="group">
-        <div className="overflow-hidden bg-white">
+        <div className="overflow-hidden">
           <img
             src="/observation-tower.jpg"
             alt="Vibrant Valley Observation Tower"
@@ -448,26 +451,67 @@ export function Experience() {
             loading="lazy"
           />
         </div>
-
-        <div className="mt-5">
-          <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
-            Wildlife Experience
-          </p>
-          <h3 className="mt-2 font-display text-3xl text-[#183022]">
-            Observation Tower
-          </h3>
-          <p className="mt-2 text-[#183022]/65 leading-relaxed">
-            Rise above the landscape and experience panoramic views of
-            Vibrant Valley and the surrounding Velavadar wildlife.
-          </p>
-        </div>
       </div>
-    </Reveal>
 
-    {/* Wildlife Studio */}
-    <Reveal>
-      <div className="group">
-        <div className="overflow-hidden bg-white">
+      {/* Content */}
+      <div className="lg:px-4">
+        <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
+          Wildlife Experience
+        </p>
+
+        <h3 className="mt-4 font-display text-4xl md:text-5xl text-[#183022] leading-tight">
+          Rise above the landscape and experience panoramic views.
+        </h3>
+
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-4 text-[#183022]/65">
+          <p>— 360° Panoramic Views</p>
+          <p>— Multi-Level Viewing Decks</p>
+          <p>— Wildlife Observation</p>
+          <p>— Nature Photography</p>
+          <p>— Sustainable Bamboo Design</p>
+          <p>— Velavadar Landscape Views</p>
+        </div>
+
+        <p className="mt-8 italic text-[#8E4A35] text-lg">
+          A landmark experience surrounded by nature and wildlife.
+        </p>
+      </div>
+
+    </div>
+  </Reveal>
+
+
+  {/* Wildlife Studio */}
+  <Reveal>
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+      {/* Content */}
+      <div className="lg:px-4 order-2 lg:order-1">
+        <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
+          Signature Stay
+        </p>
+
+        <h3 className="mt-4 font-display text-4xl md:text-5xl text-[#183022] leading-tight">
+          Stay closer to nature, comfort and open skies.
+        </h3>
+
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-4 text-[#183022]/65">
+          <p>— Luxury 1 BHK Studio</p>
+          <p>— Wildlife Watching Terrace</p>
+          <p>— Indoor–Outdoor Living</p>
+          <p>— Panoramic Terrace Deck</p>
+          <p>— Open Parking</p>
+          <p>— Nature-Focused Stay</p>
+        </div>
+
+        <p className="mt-8 italic text-[#8E4A35] text-lg">
+          Peaceful stays and memorable moments close to nature.
+        </p>
+      </div>
+
+      {/* Image */}
+      <div className="group order-1 lg:order-2">
+        <div className="overflow-hidden">
           <img
             src="/wildlife-studio.jpg"
             alt="Vibrant Valley Signature Wildlife Studio"
@@ -475,24 +519,12 @@ export function Experience() {
             loading="lazy"
           />
         </div>
+      </div>
 
-        <div className="mt-5">
-          <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
-            Signature Stay
-          </p>
-          <h3 className="mt-2 font-display text-3xl text-[#183022]">
-            Wildlife Studio
-          </h3>
-          <p className="mt-2 text-[#183022]/65 leading-relaxed">
-            A private nature retreat designed for immersive wildlife views,
-            peaceful stays and memorable moments close to nature.
-          </p>
-        </div>
-      </div>
-    </Reveal>
-      </div>
     </div>
-  </div>
+  </Reveal>
+
+</div>
 </section>
 );
 }
