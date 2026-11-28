@@ -525,6 +525,7 @@ export function Experience() {
   </Reveal>
 
 </div>
+  </div>
 </section>
 );
 }
