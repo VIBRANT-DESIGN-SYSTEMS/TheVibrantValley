@@ -419,7 +419,80 @@ export function Experience() {
             <ExperienceBlock key={block.id} block={block} flip={i % 2 === 1} />
           ))}
         </div>
+        {/* Featured Experiences */}
+<div className="mt-24">
+  <Reveal>
+    <Eyebrow>Signature Experiences</Eyebrow>
+
+    <SectionTitle className="mt-4 text-5xl md:text-6xl lg:text-7xl max-w-4xl">
+      Discover Something
+      <span className="italic text-[#8E4A35]"> Extraordinary.</span>
+    </SectionTitle>
+
+    <p className="mt-6 max-w-2xl text-[#183022]/70 text-lg leading-relaxed">
+      Explore thoughtfully designed experiences that bring you closer to
+      nature, wildlife and the unique spirit of Vibrant Valley.
+    </p>
+  </Reveal>
+
+  <div className="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+    {/* Observation Tower */}
+    <Reveal>
+      <div className="group">
+        <div className="overflow-hidden bg-white">
+          <img
+            src="/observation-tower.jpg"
+            alt="Vibrant Valley Observation Tower"
+            className="w-full h-auto transition-transform duration-700 group-hover:scale-[1.02]"
+            loading="lazy"
+          />
+        </div>
+
+        <div className="mt-5">
+          <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
+            Wildlife Experience
+          </p>
+          <h3 className="mt-2 font-display text-3xl text-[#183022]">
+            Observation Tower
+          </h3>
+          <p className="mt-2 text-[#183022]/65 leading-relaxed">
+            Rise above the landscape and experience panoramic views of
+            Vibrant Valley and the surrounding Velavadar wildlife.
+          </p>
+        </div>
       </div>
+    </Reveal>
+
+    {/* Wildlife Studio */}
+    <Reveal>
+      <div className="group">
+        <div className="overflow-hidden bg-white">
+          <img
+            src="/wildlife-studio.jpg"
+            alt="Vibrant Valley Signature Wildlife Studio"
+            className="w-full h-auto transition-transform duration-700 group-hover:scale-[1.02]"
+            loading="lazy"
+          />
+        </div>
+
+        <div className="mt-5">
+          <p className="text-xs uppercase tracking-[0.25em] text-[#8E4A35]">
+            Signature Stay
+          </p>
+          <h3 className="mt-2 font-display text-3xl text-[#183022]">
+            Wildlife Studio
+          </h3>
+          <p className="mt-2 text-[#183022]/65 leading-relaxed">
+            A private nature retreat designed for immersive wildlife views,
+            peaceful stays and memorable moments close to nature.
+          </p>
+        </div>
+      </div>
+    </Reveal>
+
+  </div>
+</div>
     </section>
   );
 }
