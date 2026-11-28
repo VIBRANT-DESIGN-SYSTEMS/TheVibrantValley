@@ -490,13 +490,12 @@ export function Experience() {
         </div>
       </div>
     </Reveal>
-
+      </div>
+    </div>
   </div>
-</div>
-    </section>
-  );
+</section>
+);
 }
-
 /* ----------------------------------------------------------- Generations */
 
 export function Generations() {
